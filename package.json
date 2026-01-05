@@ -1,0 +1,25 @@
+{
+  "name": "umkm-system",
+  "version": "1.0.0",
+  "description": "Sistem Bisnis UMKM - Manajemen Penjualan & Inventory",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Building...'",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "umkm",
+    "pos",
+    "inventory",
+    "invoicing"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@libsql/client": "^0.4.0"
+  },
+  "devDependencies": {
+    "vercel": "^33.0.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/**/*.js",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "public/**",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "/api/$1"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/public/$1"
+    }
+  ],
+  "env": {
+    "TURSO_DATABASE_URL": "libsql://umkm-system-linnuha96.aws-ap-northeast-1.turso.io",
+    "TURSO_AUTH_TOKEN": "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3Njc2MjEyNDAsImlkIjoiODgzMjFhYzItNmJmYS00YTBkLWIzMmUtMGFiOWE2MDYwMmQ2IiwicmlkIjoiNzc0ODU0ZTEtNzU5OC00YTdiLTg0ZGMtMzU0ZGU0OTljOGNhIn0.GkRXFS7gnNuUpc7wpdMa5qokfMvWXKTdDHQ8QYGTeC6Q7q-EOfUYgs6xZugyORTzzGvUBgHbLU0Oy-7_RrgjDA"
+  }
+}
